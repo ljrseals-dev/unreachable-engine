@@ -1,4 +1,5 @@
 # Unreachable Engine Workspace
+game-engine-docs
 
 A modular C++20 3D game-engine foundation with a headless, deterministic development path. The repository is deliberately documented so offline LLMs and coding agents can continue engineering work without network access or prior conversation history. The current build includes ten compiled engine modules and a deterministic Null rendering backend; it is not yet a complete desktop or GPU-rendering engine.
 
