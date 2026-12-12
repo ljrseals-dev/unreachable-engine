@@ -1,0 +1,61 @@
+{
+  "contract_version": "1.0.0",
+  "generated_by": "Hammer/tools/export_contracts.cpp",
+  "tribute": {
+    "weapon_name": "Seals-9 Service Rifle",
+    "weapon_description": "Standard issue. Named in honor of Officer E. Seals.",
+    "substation_name": "E. Seals Memorial Substation",
+    "objective_tag": "Beale Substation 02",
+    "dispatcher": {
+      "Approach": "All units, approaching the E. Seals Memorial Substation. Grid unstable.",
+      "ActiveFight": "Contacts engaged near the substation. Hold the line.",
+      "PowerCut": "Warning: Power grid failure. Switching to emergency backups.",
+      "DarkPhase": "Grid is dark. Secure the substation panel. Watch your corners.",
+      "Resolved": "Substation secured. Seals would be proud."
+    }
+  },
+  "attributes": {
+    "max_health": 100,
+    "max_stamina": 100
+  },
+  "weapon": {
+    "clip_size": 30,
+    "max_ammo": 120,
+    "starting_reserve": 90,
+    "recoil_pitch": 0.5,
+    "recoil_yaw": 0.2
+  },
+  "movement": {
+    "max_walk_speed": 420,
+    "ground_acceleration": 2048,
+    "ground_friction": 8,
+    "air_control": 0.35,
+    "jump_z_velocity": 350,
+    "hammer_only_max_sprint_speed": 900
+  },
+  "perception": {
+    "sight_radius": 2000,
+    "hearing_radius": 1500
+  },
+  "director": {
+    "ue_phase_map": {
+      "Approach": "PreFight",
+      "ActiveFight": "PreFight",
+      "PowerCut": "PowerCut",
+      "DarkPhase": "DarkPhase",
+      "Resolved": "Resolve"
+    },
+    "timing_seconds": {
+      "PreFight": 30,
+      "PowerCut": 4,
+      "DarkPhase": 120
+    }
+  },
+  "audio": {
+    "Approach": { "cue": "Rain_Bed", "volume": 0.8 },
+    "ActiveFight": { "cue": "Rain_Bed", "volume": 0.8 },
+    "PowerCut": { "cue": "PowerCut_Sweep", "volume": 1 },
+    "DarkPhase": { "cue": "Rain_Bed_Muffled", "volume": 0.9 },
+    "Resolved": { "cue": "Rain_Bed", "volume": 0.8 }
+  }
+}

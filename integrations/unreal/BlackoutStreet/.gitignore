@@ -1,0 +1,65 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+*.pdb
+*.dll
+*.exe
+*.lib
+*.exp
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.ipa
+*.apk
+*.aab
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Content that should not be committed until intentional
+# (keep Content/ folder structure but ignore large binaries if needed)
+# Content/**/*.uasset  # uncomment if you want to ignore binary assets
+
+# Local config / secrets
+Config/DefaultEngine.ini.local
+*.local.ini
+CesiumIonToken.txt
+*.token
+
+# Profiling
+Tracy/
+*.tracy
+
+# Python / scripts cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Packages
+*.zip
+*.7z
+*.rar
